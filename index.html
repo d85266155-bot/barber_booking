@@ -30,6 +30,12 @@ details.more{border-top:1px solid var(--line);padding-top:10px}details.more summ
 <div class="prog" id="prog"><span></span><span></span><span></span></div>
 <div class="err" id="warn" hidden></div>
 <div class="ok" id="done" hidden></div>
+<section class="box" id="invite" hidden>
+<div style="font:700 20px var(--font-display);color:var(--gold-text)" id="invT"></div>
+<p class="sub" id="invD" style="margin:0"></p>
+<div class="pick" id="invL" style="word-break:break-all;font-size:14px;font-weight:500"></div>
+<div class="nav"><a class="send" id="invWa" target="_blank" rel="noopener"></a><button class="btn sec" type="button" id="invCp"></button></div>
+</section>
 <div id="form" style="display:grid;gap:16px">
 <section class="box" data-s="1">
 <h2 class="step"><i>1</i><span data-t="s1"></span></h2>
@@ -92,6 +98,7 @@ base: "Шаш қию · ", ext: "Қосымша қызмет (қаласаңыз
 people: " адам", total: "Жалпы уақыт: ", approx: "шамамен ", none: "Бұл күні бос уақыт жоқ. Басқа күнді таңдаңыз.", nofree: "Қазір бос уақыт жоқ. Кейінірек қайта кіріңіз.",
 ok: "Жазылдыңыз ✓", pay: "Төлем: ", inCash: " қолма-қол", inCard: " Kaspi", cant: "Келе алмайтын болсаңыз, шеберге алдын ала хабарласыңыз: ",
 taken: "Бұл уақыт енді бос емес. Басқа уақытты таңдаңыз.", sendf: "Жіберу мүмкін болмады. Интернетті тексеріп, қайталаңыз.", loadf: "Бос уақыттарды жүктеу мүмкін болмады. Интернетті тексеріп, бетті жаңартыңыз.",
+invT: "🎁 Досыңды шақыр: жеңілдік ал", invD: "Мына сілтемені досыңа жібер. Ол жазылып, келгенде саған 10% жеңілдік. 5 дос = 50%.", invWa: "WhatsApp арқылы жіберу", invCp: "Сілтемені көшіру", invOk: "Көшірілді ✓", invMsg: "Сәлем! Шашты қидыруға мына сілтеме арқылы жазыл: ",
 sub2: "Үш қадам: қызмет, уақыт, телефон.", s1: "Кімге?", bAdult: "ересек", bChild: "бала", sumL: "Жиыны", s2: "Қай күні, қай уақытта?", s3: "Сома және байланыс", oHair: "Шаш қию", oHB: "Шаш + сақал", oChild: "Бала шаш қию", oDye: "Шаш бояу", next: "Әрі қарай →", back: "← Артқа", more: "Тағы адам қосу немесе төлем түрі ▾", picked: "Таңдалды: ",
 topay: "Төленетін сома: ", payAt: "Салонда шеберге төлейсіз", price: "Прайс (баға тізімі)", priceH: "Баға тізімі", plAdult: "Шаш қию · ересек", plChild: "Шаш қию · бала", plAdd: "Қосымша (шаш қиюға қосылады)", plNote: "Салонда шеберге төлейсіз. Қолма-қол және Kaspi бағалары әртүрлі.", cfg: "Бет әлі бапталмаған (Firebase деректері жоқ).", hair: "Шаш қию",
 blk: "Кешіріңіз, осы нөмірге онлайн жазылу қазір мүмкін емес. Шеберге тікелей хабарласыңыз: ",
@@ -105,6 +112,7 @@ base: "Стрижка · ", ext: "Дополнительно (по желани�
 people: " чел.", total: "Общее время: ", approx: "примерно ", none: "В этот день нет свободного времени. Выберите другой день.", nofree: "Сейчас нет свободного времени. Зайдите позже.",
 ok: "Вы записаны ✓", pay: "Оплата: ", inCash: " наличными", inCard: " Kaspi", cant: "Если не сможете прийти, заранее сообщите мастеру: ",
 taken: "Это время уже занято. Выберите другое.", sendf: "Не удалось отправить. Проверьте интернет и повторите.", loadf: "Не удалось загрузить время. Проверьте интернет и обновите страницу.",
+invT: "🎁 Пригласи друга: получи скидку", invD: "Отправь эту ссылку другу. Когда он запишется и придёт, тебе скидка 10%. 5 друзей = 50%.", invWa: "Отправить через WhatsApp", invCp: "Скопировать ссылку", invOk: "Скопировано ✓", invMsg: "Привет! Запишись на стрижку по этой ссылке: ",
 sub2: "Три шага: услуга, время, телефон.", s1: "Для кого?", bAdult: "взрослый", bChild: "ребёнок", sumL: "Итого", s2: "Когда вам удобно?", s3: "Итого и ваши данные", oHair: "Стрижка", oHB: "Стрижка + борода", oChild: "Детская стрижка", oDye: "Окрашивание", next: "Далее →", back: "← Назад", more: "Добавить человека или способ оплаты ▾", picked: "Выбрано: ",
 topay: "К оплате: ", payAt: "Оплата мастеру в салоне", price: "Прайс (цены)", priceH: "Цены", plAdult: "Стрижка · взрослый", plChild: "Стрижка · ребёнок", plAdd: "Дополнительно (к стрижке)", plNote: "Оплата мастеру в салоне. Цены наличными и Kaspi отличаются.", cfg: "Страница ещё не настроена (нет данных Firebase).", hair: "Стрижка",
 blk: "Извините, онлайн-запись на этот номер сейчас невозможна. Пожалуйста, свяжитесь с мастером напрямую: ",
@@ -154,7 +162,32 @@ $("addr").textContent = t.addr; $("map").href = MAP_URL;
 $("master").textContent = MASTER; $("tel").textContent = PHONE; $("tel").href = "tel:" + PHONE;
 $("wa").href = "https://wa.me/" + digits(PHONE);
 document.querySelectorAll("#lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-l") === LANG)); });
+drawInvite();
 }
+var INV_BASE = "https://d85266155-bot.github.io/barber_booking/", INV_SALT = "tuz2026", INV = "";
+function invLink() { return INV_BASE + "?ref=" + INV; }
+function drawInvite() {
+var t = L(), box = $("invite");
+if (!INV) { box.hidden = true; return; }
+box.hidden = false;
+$("invT").textContent = t.invT; $("invD").textContent = t.invD; $("invL").textContent = invLink();
+$("invWa").textContent = t.invWa; $("invCp").textContent = t.invCp;
+$("invWa").href = "https://wa.me/?text=" + encodeURIComponent(t.invMsg + invLink());
+}
+$("invCp").onclick = function () {
+var b = this, done = function () { b.textContent = L().invOk; setTimeout(function () { b.textContent = L().invCp; }, 2000); };
+if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(invLink()).then(done, function () {});
+else { var ta = document.createElement("textarea"); ta.value = invLink(); document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta); }
+};
+function setInvite(phone) {
+return sha(INV_SALT + digits(phone).slice(-10)).then(function (h) {
+if (!h) return;
+INV = h.slice(0, 6);
+try { localStorage.setItem("bk-ref", INV); } catch (e) {}
+drawInvite();
+});
+}
+try { var sr = localStorage.getItem("bk-ref"); if (sr && /^[0-9a-f]{6}$/.test(sr)) INV = sr; } catch (e) {}
 var STEP = 1;
 function showStep(n) {
 STEP = n;
@@ -323,6 +356,8 @@ chk.then(function (h) {
 if (h && blocked.indexOf(h) >= 0) { fail(t.blk + MASTER + " " + PHONE); btn.disabled = false; window.scrollTo(0, 0); return; }
 send();
 });
+var REF = "";
+try { var rm = new URLSearchParams(location.search).get("ref"); if (rm && /^[A-Za-z0-9_-]{1,20}$/.test(rm)) REF = rm; } catch (e) {}
 function send() {
 var body = { fields: {
 name: { stringValue: name }, phone: { stringValue: phone },
@@ -331,6 +366,7 @@ status: { stringValue: "new" }, created: { integerValue: String(Date.now()) },
 persons: { stringValue: st.persons.map(function (p) { return p.k; }).join("") }, pay: { stringValue: st.pay },
 svc: { stringValue: svcStr() }
 } };
+if (REF) body.fields.ref = { stringValue: REF };
 fetch(BASE + "/bookings?documentId=" + id + "&key=" + FB_KEY, {
 method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
 }).then(function (r) {
@@ -343,6 +379,7 @@ $("done").hidden = false;
 $("done").innerHTML = t.ok + "<br>" + dt.getDate() + " " + t.MF[dt.getMonth()] + ", " + t.WDF[dt.getDay()] + ", " + tm + " (" + t.approx + sumMin() + t.min + ")<br>" + lines.join("<br>") +
 "<br>" + t.pay + money(sums()) + (st.pay === "card" ? t.inCard : t.inCash) + "<br>📍 " + t.addr + "<br><br><span class='red' style='display:block'>" + t.cant + MASTER + " " + PHONE + "</span>";
 $("form").style.display = "none";
+setInvite(phone);
 window.scrollTo(0, 0);
 } else if (r.status === 409) {
 fail(t.taken); st.time = ""; load(); window.scrollTo(0, 0);
