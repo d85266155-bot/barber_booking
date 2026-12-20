@@ -30,12 +30,6 @@ details.more{border-top:1px solid var(--line);padding-top:10px}details.more summ
 <div class="prog" id="prog"><span></span><span></span><span></span></div>
 <div class="err" id="warn" hidden></div>
 <div class="ok" id="done" hidden></div>
-<section class="box" id="invite" hidden>
-<div style="font:700 20px var(--font-display);color:var(--gold-text)" id="invT"></div>
-<p class="sub" id="invD" style="margin:0"></p>
-<div class="pick" id="invL" style="word-break:break-all;font-size:14px;font-weight:500"></div>
-<div class="nav"><a class="send" id="invWa" target="_blank" rel="noopener"></a><button class="btn sec" type="button" id="invCp"></button></div>
-</section>
 <div id="form" style="display:grid;gap:16px">
 <section class="box" data-s="1">
 <h2 class="step"><i>1</i><span data-t="s1"></span></h2>
@@ -74,11 +68,16 @@ details.more{border-top:1px solid var(--line);padding-top:10px}details.more summ
 <div>📍 <span id="addr"></span> · <a id="map" target="_blank" rel="noopener" data-t="map"></a></div>
 <div>📞 <span id="master"></span>: <a id="tel"></a> · <a id="wa" target="_blank" rel="noopener">WhatsApp</a></div>
 </section>
+<section class="box" id="invite" hidden>
+<div style="font:700 20px var(--font-display);color:var(--gold-text)" id="invT"></div>
+<p class="sub" id="invD" style="margin:0"></p>
+<div class="pick" id="invL" style="word-break:break-all;font-size:14px;font-weight:500"></div>
+<div class="nav"><a class="send" id="invWa" target="_blank" rel="noopener"></a><button class="btn sec" type="button" id="invCp"></button></div>
+</section>
 </main>
 <script>
 var FB_PROJECT = "barber-d1171";
 var FB_KEY = "AIzaSyD2062z15S1jj92gtjEHgzHKHNcTuMAWoI";
-var SHOP_NAME = "Saltanat space";
 var MASTER = "Даурен";
 var PHONE = "+77082761993";
 var PRICES = { A: { cash: 4000, card: 4500 }, C: { cash: 3000, card: 3500 } };
@@ -90,7 +89,7 @@ var CHILD_AGE = 13;
 var MAX_PERSONS = 3;
 var MAP_URL = "https://2gis.kz/uralsk/geo/70000001040765501";
 var TX = {
-kk: { title: ": жазылу", sub: "Бос күн мен уақытты таңдаңыз, атыңыз бен нөміріңізді жазыңыз. Жазылу бірден тіркеледі.",
+kk: { title: "Онлайн жазылу", sub: "Бос күн мен уақытты таңдаңыз, атыңыз бен нөміріңізді жазыңыз. Жазылу бірден тіркеледі.",
 red: "Келе алмайтын болсаңыз, шеберге алдын ала хабарласыңыз!", who: "Кім келеді?", add: "+ Тағы адам қосу", payl: "Төлем түрі (салонда шеберге төлейсіз)",
 day: "Күні", free: "Бос уақыт", name: "Атыңыз", phone: "Телефон (WhatsApp)", go: "Жазылу", map: "2GIS картасынан ашу",
 nph: "Мысалы, Нұрлан", addr: "Астана 5/1, «Saltanat space» салоны", one: "Кімге?", nth: "-адам", rm: "Өшіру", adult: "Ересек", child: "Бала (13 жасқа дейін)",
@@ -100,11 +99,11 @@ ok: "Жазылдыңыз ✓", pay: "Төлем: ", inCash: " қолма-қол
 taken: "Бұл уақыт енді бос емес. Басқа уақытты таңдаңыз.", sendf: "Жіберу мүмкін болмады. Интернетті тексеріп, қайталаңыз.", loadf: "Бос уақыттарды жүктеу мүмкін болмады. Интернетті тексеріп, бетті жаңартыңыз.",
 invT: "🎁 Досыңды шақыр: жеңілдік ал", invD: "Мына сілтемені досыңа жібер. Ол жазылып, келгенде саған 10% жеңілдік. 5 дос = 50%.", invWa: "WhatsApp арқылы жіберу", invCp: "Сілтемені көшіру", invOk: "Көшірілді ✓", invMsg: "Сәлем! Шашты қидыруға мына сілтеме арқылы жазыл: ",
 sub2: "Үш қадам: қызмет, уақыт, телефон.", s1: "Кімге?", bAdult: "ересек", bChild: "бала", sumL: "Жиыны", s2: "Қай күні, қай уақытта?", s3: "Сома және байланыс", oHair: "Шаш қию", oHB: "Шаш + сақал", oChild: "Бала шаш қию", oDye: "Шаш бояу", next: "Әрі қарай →", back: "← Артқа", more: "Тағы адам қосу немесе төлем түрі ▾", picked: "Таңдалды: ",
-topay: "Төленетін сома: ", payAt: "Салонда шеберге төлейсіз", friend: "🎁 Досыңыздың сілтемесі: жаңа клиентке 10% жеңілдік", price: "Прайс (баға тізімі)", priceH: "Баға тізімі", plAdult: "Шаш қию · ересек", plChild: "Шаш қию · бала", plAdd: "Қосымша (шаш қиюға қосылады)", plNote: "Салонда шеберге төлейсіз. Қолма-қол және Kaspi бағалары әртүрлі.", cfg: "Бет әлі бапталмаған (Firebase деректері жоқ).", hair: "Шаш қию",
+topay: "Төленетін сома: ", payAt: "Салонда шеберге төлейсіз", disc: "🎁 Жеңілдік (дос сілтемесі)", friend: "🎁 Досыңыздың сілтемесі: жаңа клиентке 10% жеңілдік", price: "Прайс (баға тізімі)", priceH: "Баға тізімі", plAdult: "Шаш қию · ересек", plChild: "Шаш қию · бала", plAdd: "Қосымша (шаш қиюға қосылады)", plNote: "Салонда шеберге төлейсіз. Қолма-қол және Kaspi бағалары әртүрлі.", cfg: "Бет әлі бапталмаған (Firebase деректері жоқ).", hair: "Шаш қию",
 blk: "Кешіріңіз, осы нөмірге онлайн жазылу қазір мүмкін емес. Шеберге тікелей хабарласыңыз: ",
 WD: ["жс", "дс", "сс", "ср", "бс", "жм", "сб"], WDF: ["жексенбі", "дүйсенбі", "сейсенбі", "сәрсенбі", "бейсенбі", "жұма", "сенбі"],
 MF: ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"] },
-ru: { title: ": запись", sub: "Выберите свободный день и время, укажите имя и номер. Запись регистрируется сразу.",
+ru: { title: "Онлайн-запись", sub: "Выберите свободный день и время, укажите имя и номер. Запись регистрируется сразу.",
 red: "Если не сможете прийти, заранее сообщите мастеру!", who: "Кто придёт?", add: "+ Добавить человека", payl: "Способ оплаты (мастеру в салоне)",
 day: "Дата", free: "Свободное время", name: "Ваше имя", phone: "Телефон (WhatsApp)", go: "Записаться", map: "Открыть в 2GIS",
 nph: "Например, Нурлан", addr: "Астана 5/1, салон «Saltanat space»", one: "Для кого?", nth: "-й человек", rm: "Удалить", adult: "Взрослый", child: "Ребёнок (до 13 лет)",
@@ -114,7 +113,7 @@ ok: "Вы записаны ✓", pay: "Оплата: ", inCash: " наличны
 taken: "Это время уже занято. Выберите другое.", sendf: "Не удалось отправить. Проверьте интернет и повторите.", loadf: "Не удалось загрузить время. Проверьте интернет и обновите страницу.",
 invT: "🎁 Пригласи друга: получи скидку", invD: "Отправь эту ссылку другу. Когда он запишется и придёт, тебе скидка 10%. 5 друзей = 50%.", invWa: "Отправить через WhatsApp", invCp: "Скопировать ссылку", invOk: "Скопировано ✓", invMsg: "Привет! Запишись на стрижку по этой ссылке: ",
 sub2: "Три шага: услуга, время, телефон.", s1: "Для кого?", bAdult: "взрослый", bChild: "ребёнок", sumL: "Итого", s2: "Когда вам удобно?", s3: "Итого и ваши данные", oHair: "Стрижка", oHB: "Стрижка + борода", oChild: "Детская стрижка", oDye: "Окрашивание", next: "Далее →", back: "← Назад", more: "Добавить человека или способ оплаты ▾", picked: "Выбрано: ",
-topay: "К оплате: ", payAt: "Оплата мастеру в салоне", friend: "🎁 Ссылка друга: новому клиенту скидка 10%", price: "Прайс (цены)", priceH: "Цены", plAdult: "Стрижка · взрослый", plChild: "Стрижка · ребёнок", plAdd: "Дополнительно (к стрижке)", plNote: "Оплата мастеру в салоне. Цены наличными и Kaspi отличаются.", cfg: "Страница ещё не настроена (нет данных Firebase).", hair: "Стрижка",
+topay: "К оплате: ", payAt: "Оплата мастеру в салоне", disc: "🎁 Скидка (ссылка друга)", friend: "🎁 Ссылка друга: новому клиенту скидка 10%", price: "Прайс (цены)", priceH: "Цены", plAdult: "Стрижка · взрослый", plChild: "Стрижка · ребёнок", plAdd: "Дополнительно (к стрижке)", plNote: "Оплата мастеру в салоне. Цены наличными и Kaspi отличаются.", cfg: "Страница ещё не настроена (нет данных Firebase).", hair: "Стрижка",
 blk: "Извините, онлайн-запись на этот номер сейчас невозможна. Пожалуйста, свяжитесь с мастером напрямую: ",
 WD: ["вс", "пн", "вт", "ср", "чт", "пт", "сб"], WDF: ["воскресенье", "понедельник", "вторник", "среда", "четверг", "пятница", "суббота"],
 MF: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"] }
@@ -154,9 +153,9 @@ $("pbtn").onclick = function () { $("pbox").hidden = !$("pbox").hidden; drawPric
 function applyLang() {
 var t = L();
 document.documentElement.lang = LANG;
-document.title = SHOP_NAME;
+document.title = t.title;
 document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t[el.getAttribute("data-t")]; });
-$("title").textContent = SHOP_NAME + t.title;
+$("title").textContent = t.title;
 $("name").placeholder = t.nph;
 $("addr").textContent = t.addr; $("map").href = MAP_URL;
 $("master").textContent = MASTER; $("tel").textContent = PHONE; $("tel").href = "tel:" + PHONE;
@@ -256,6 +255,7 @@ bh += '<div class="r"><span>' + who + t.hair + " · " + (p.k === "C" ? t.bChild 
 if (p.B) bh += '<div class="r"><span>' + who + "+ " + t.B + '</span><span>' + money(SV.B.price) + '</span></div>';
 if (p.D) bh += '<div class="r"><span>' + who + "+ " + t.D + '</span><span>' + money(SV.D.price) + '</span></div>';
 });
+if (REFQ) { var raw = 0; st.persons.forEach(function (p) { raw += pPrice(p); }); bh += '<div class="r"><span>' + t.disc + '</span><span>\u2212\u00a0' + money(raw - tot).replace(/^/, "") + '</span></div>'; }
 bh += '<div class="p">' + t.total + t.approx + sumMin() + t.min + "</div>";
 $("bk").innerHTML = bh;
 $("gtot").innerHTML = (REFQ ? t.friend + "<br>" : "") + t.topay + money(tot) + " · " + (st.pay === "card" ? t.kaspi : t.cash) + "<br><span style=\"font-size:14px;font-weight:600\">" + t.payAt + "</span>";
